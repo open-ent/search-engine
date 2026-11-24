@@ -26,3 +26,7 @@ developer.id
 .env
 dependency-reduced-pom.xml
 edifice
+# Bundle React (frontend/, vite build) : construit par le CI et par build.sh, jamais commité.
+/src/main/resources/public/index.js
+/src/main/resources/public/index.css
+/src/main/resources/public/*-????????.*

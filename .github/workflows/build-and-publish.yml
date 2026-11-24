@@ -92,6 +92,29 @@ jobs:
       - name: Purger entcore du cache Maven (versions -patched republiées)
         run: rm -rf ~/.m2/repository/org/entcore
 
+      # IHM React (vue searchengine.html -> /searchengine/public/index.js) : construite ici à
+      # chaque build plutôt que commitée, sinon le jar embarque le dernier bundle commité à la
+      # main (ex. celui du 26/10). Paquets privés @open-ent -> auth OPENENT_PACKAGES_TOKEN.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10
+      - name: Build frontend React (sous-projet Vite frontend/)
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.OPENENT_PACKAGES_TOKEN }}
+        run: |
+          cd frontend
+          # Les @open-ent/* sont publiés sur un tag MOBILE (2.5.30-patched) : le lock fige une
+          # URL de tarball que GitHub Packages rejette en 409 après republication. On re-résout.
+          node scripts/refresh-open-ent-lock.mjs
+          pnpm install --no-frozen-lockfile
+          pnpm build
+          mkdir -p ../src/main/resources/public
+          cp -r dist/public/. ../src/main/resources/public/
+          test -f ../src/main/resources/public/index.js || { echo "::error::public/index.js manquant (IHM React)"; exit 1; }
+
       - name: Build fat JAR
         run: |
           ENTCORE_OPT=""

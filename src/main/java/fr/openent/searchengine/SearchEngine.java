@@ -34,8 +34,7 @@ public class SearchEngine extends BaseServer {
     promise.future().map(e -> {
       final SearchEngineController controller = new SearchEngineController(
         config.getInteger("max-sec-time-allowed", 4), pagingSize,
-        config.getInteger("search-word-min-size", 4),
-        config.getString("frontend-ui", "react"));
+        config.getInteger("search-word-min-size", 4));
       // Source OpenSearch (index Explorer). La conf est celle du module si elle
       // existe, sinon celle de la plateforme (sharedData « server »). Absente,
       // le service se désactive et le moteur garde ses seules sources historiques.

@@ -41,8 +41,8 @@ import io.vertx.core.shareddata.AsyncMap;
 import org.entcore.common.events.EventStore;
 import org.entcore.common.events.EventStoreFactory;
 import org.entcore.common.search.SearchingHandler;
-import org.entcore.common.user.UserInfos;
 import org.entcore.common.user.UserUtils;
+import org.entcore.common.user.UserInfos;
 import org.vertx.java.core.http.RouteMatcher;
 
 import java.util.*;
@@ -56,8 +56,6 @@ public class SearchEngineController extends BaseController {
 	private Integer maxSecTimeAllowed;
 	private Integer pagingSizePerCollection;
 	private Integer searchWordMinSize;
-	/** IHM par défaut servie sur GET "" : "react" (nouvelle) ou "angular" (ancienne). Pilotée par la conf `frontend-ui` (alimentée par FRONTEND_UI_DEFAULT). */
-	private String frontendUi;
 	/** Source OpenSearch (index Explorer) — désactivée si la plateforme n'expose pas de conf Elasticsearch. */
 	private ExplorerSearchService explorerSearch;
 	private static final I18n i18n = I18n.getInstance();
@@ -76,11 +74,10 @@ public class SearchEngineController extends BaseController {
 	 * Creates a new controller.
 	 */
 	public SearchEngineController(final Integer maxSecTimeAllowed, final Integer pagingSizePerCollection,
-								  final Integer searchWordMinSize, final String frontendUi) {
+								  final Integer searchWordMinSize) {
 		this.maxSecTimeAllowed = maxSecTimeAllowed;
 		this.pagingSizePerCollection = pagingSizePerCollection;
 		this.searchWordMinSize = searchWordMinSize;
-		this.frontendUi = ("angular".equals(frontendUi)) ? "angular" : "react";
 	}
 
 	/** Injecté par le verticle : la création exige le Vertx et la conf du module. */
@@ -96,62 +93,7 @@ public class SearchEngineController extends BaseController {
 	@ApiDoc("Allows to display the main view")
 	@SecuredAction("searchengine.auth")
 	public void view(HttpServerRequest request) {
-		withPreferredUi(request, frontendUi, ui -> viewWith(request, ui));
-	}
-
-	/** Clé de préférence usager (« Paramètres du compte → Interfaces en cours de renouvellement ») portant le choix d'IHM. */
-	private static final String UI_PREFERENCE = "searchengineUi";
-
-	/**
-	 * IHM à servir, par ordre de priorité : la dérogation d'URL {@code ?ui=react|angular} (non mémorisée), la préférence
-	 * de l'usager (clé {@code searchengineUi}), puis celle de la plateforme. La préférence est lue à sa source, le nœud
-	 * {@code UserAppConf} du graphe ; aucune panne de cette lecture n'empêche le module de s'afficher.
-	 */
-	private void withPreferredUi(final HttpServerRequest request, final String platformUi, final io.vertx.core.Handler<String> handler) {
-		final String forced = request.getParam("ui");
-		if ("react".equals(forced) || "angular".equals(forced)) {
-			handler.handle(forced);
-			return;
-		}
-		org.entcore.common.user.UserUtils.getUserInfos(eb, request, user -> {
-			if (user == null) {
-				handler.handle(platformUi);
-				return;
-			}
-			final String query = "MATCH (:User {id:{userId}})-[:PREFERS]->(uac:UserAppConf) RETURN uac." + UI_PREFERENCE + " AS preference";
-			try {
-				org.entcore.common.neo4j.Neo4j.getInstance().execute(query, new JsonObject().put("userId", user.getUserId()),
-						message -> handler.handle(readUi(message.body(), platformUi)));
-			} catch (Exception e) {
-				// Graphe non initialisé pour ce module (`neo4j: false`) : la plateforme tranche, jamais d'erreur 500.
-				handler.handle(platformUi);
-			}
-		});
-	}
-
-	/** Extrait le choix d'IHM du résultat Neo4j — la préférence y est rangée en CHAÎNE JSON, ex. {"ui":"react"}. */
-	static String readUi(JsonObject body, String platformUi) {
-		try {
-			final io.vertx.core.json.JsonArray rows = body.getJsonArray("result", new io.vertx.core.json.JsonArray());
-			if (rows.isEmpty()) return platformUi;
-			final String raw = rows.getJsonObject(0).getString("preference");
-			if (raw == null || raw.trim().isEmpty()) return platformUi;
-			final String ui = new JsonObject(raw).getString("ui");
-			return ("react".equals(ui) || "angular".equals(ui)) ? ui : platformUi;
-		} catch (Exception e) {
-			// Préférence illisible ou graphe en échec : jamais d'erreur pour un choix d'habillage.
-			return platformUi;
-		}
-	}
-
-	private void viewWith(final HttpServerRequest request, final String ui) {
-		// Choix de l'IHM (CCTP 51C — migration React) :
-		//  - défaut piloté par la conf `frontend-ui` (react|angular) ;
-		//  - override par requête `?ui=react|angular` (test/prévisualisation).
-		// La nouvelle IHM React est servie par `searchengine.html`, l'ancienne AngularJS
-		// (préservée) par `searchengine-angular.html`.
-		final String view = "angular".equals(ui) ? "searchengine-angular.html" : "searchengine.html";
-		renderView(request, new JsonObject(), view, null);
+		renderView(request, new JsonObject(), "searchengine.html", null);
 
 		/// Create event "access to application Search Engine" and store it, for module "statistics"
 		eventStore.createAndStoreEvent(SearchEngineEvent.ACCESS.name(), request);

@@ -6,6 +6,7 @@ import { App } from './screens/App';
 
 import './i18n';
 import '@open-ent/bootstrap/dist/index.css';
+import './search-engine.css';
 
 const queryClient = new QueryClient({
   defaultOptions: {

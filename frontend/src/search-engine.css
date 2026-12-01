@@ -1,0 +1,4 @@
+/* Search-engine is React-only; the shared Layout still adds a switch by app path. */
+[data-ui-fab] {
+  display: none !important;
+}

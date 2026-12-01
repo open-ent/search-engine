@@ -21,7 +21,7 @@ case `uname -s` in
 esac
 
 # Interface React (frontend/, Vite) : construite sur l'hôte puis rangée dans les ressources du module, pour que
-# `./build.sh install` produise à lui seul le jar complet (AngularJS + React) — aucune copie à la main.
+# `./build.sh install` produise à lui seul le jar complet — aucune copie à la main.
 # Ancien bundle supprimé d'abord et échec franc : jamais un vieux bundle embarqué en silence.
 # Prérequis : Node (26 LTS conseillé), pnpm et NODE_AUTH_TOKEN (paquets @open-ent privés).
 # Node >= 25 n'embarque plus corepack : on prend le pnpm du PATH, sinon celui de corepack.

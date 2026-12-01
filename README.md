@@ -95,6 +95,8 @@ Un mécanisme de pagination côté serveur est mis en œuvre et repose sur les m
 
 ## Modèle front-end
 
+Le module sert uniquement la nouvelle interface React ; le choix de l'interface Angular n'est plus proposé.
+
 Le modèle Front-end manipule trois objets "models" `Search, SearchType et SearchField` et fournit deux collections (listes) d'objet `searchs` (liste des résultats de la recherche) et `searchTypes`(liste des applications candidates). Il met en œuvre un mécanisme de pagination par agrégation des données.
 
 Le contrôleur `SearchEngine` assure le routage des URLs de type (#)  et l'exposition des données et comportements nécessaire aux vues.

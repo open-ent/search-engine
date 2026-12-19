@@ -27,7 +27,7 @@ importers:
         version: 2.5.30-patched
       '@open-ent/react':
         specifier: 2.5.30-patched
-        version: 2.5.30-patched(@react-spring/web@9.7.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.62.7(react@18.3.1))(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(@tiptap/react@2.11.0(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react-hook-form@7.71.1(react@18.3.1))(react-i18next@14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
+        version: 2.5.30-patched(@react-spring/web@9.7.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.62.7(react@18.3.1))(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(@tiptap/react@2.11.0(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react-hook-form@7.71.1(react@18.3.1))(react-i18next@14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)
       '@tanstack/react-query':
         specifier: 5.62.7
         version: 5.62.7(react@18.3.1)
@@ -48,11 +48,11 @@ importers:
         version: 14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     devDependencies:
       '@types/react':
-        specifier: 18.3.27
-        version: 18.3.27
+        specifier: 18.3.33
+        version: 18.3.33
       '@types/react-dom':
         specifier: 18.3.7
-        version: 18.3.7(@types/react@18.3.27)
+        version: 18.3.7(@types/react@18.3.33)
       '@vitejs/plugin-react':
         specifier: 4.7.0
         version: 4.7.0(vite@6.4.4)
@@ -60,8 +60,8 @@ importers:
         specifier: 25.0.1
         version: 25.0.1
       typescript:
-        specifier: 5.5.4
-        version: 5.5.4
+        specifier: 5.9.3
+        version: 5.9.3
       vite:
         specifier: 6.4.4
         version: 6.4.4
@@ -663,7 +663,7 @@ packages:
     engines: {node: '>= 10'}
 
   '@open-ent/bootstrap@2.5.30-patched':
-    resolution: {integrity: sha512-c3kE0V91diOllDzhhd2rKxuoHyS5hhKx/V3nkrsoZBjNIStKCAS6am6W95M2liTmGAV5PsZaGGWLnXwmrd8PXg==, tarball: https://npm.pkg.github.com/download/@open-ent/bootstrap/2.5.30-patched/4f5cec942ebf0e7cdd3114774175d38e7d582732}
+    resolution: {integrity: sha512-r7cOHQPRfLZ3+KhvpGYUaVdYh2NtZab9nSKU9E1vCdUIYAfHuRpDHejzlJ207PxrkjfKKRPNvZfTmpnaZA3e4g==, tarball: https://npm.pkg.github.com/download/@open-ent/bootstrap/2.5.30-patched/8a13259e9e15869d348fed901463b8c8c9967553}
 
   '@open-ent/client@2.5.30-patched':
     resolution: {integrity: sha512-fh4lWquSyRgrUqQ6d/ok+3G0/RqcA0LTcqcO7uCJrRHasdTds80/aWwGPVZoT469JohOXgkEfvBqN09wmv+Qyg==, tarball: https://npm.pkg.github.com/download/@open-ent/client/2.5.30-patched/9f0c4e5e8750dc44ca074d508ae6aa7c925949c3}
@@ -674,7 +674,7 @@ packages:
       react: ^18.0.0 || ^19.0.0
 
   '@open-ent/react@2.5.30-patched':
-    resolution: {integrity: sha512-zXQzfy1yWewRvmPmwEcP0cqn/Fl75h6Zu8Nc95PtMtzedj6pow9ESzWqXzhUp4SSd4dTTD/1gV1rd+3b4Kr9Jg==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/a3fa6634812c4af149255116a4b645c7d30c548a}
+    resolution: {integrity: sha512-v1aBDU/BcjlQiRp6hx0v4LDifcN23w8b1/w/h8WBC4Rdvi6AAN0eGTEql++/yUeFF956BPWDDNa5ueG1s1FAxg==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/2adb33390092cf59d8d1a574cdab25fdc930b7dc}
     peerDependencies:
       '@react-spring/web': 9.7.5
       '@tanstack/react-query': 5.62.7
@@ -687,7 +687,7 @@ packages:
       react-i18next: 14.1.3
 
   '@open-ent/tiptap-extensions@2.5.30-patched':
-    resolution: {integrity: sha512-QBc8qE/lGKoVTlwHl81dION/9vfEbNEeOJLEMgeLVAdM4yUzDaPWQJlYJ3x8Y3sNe8+vVnSVwT7EvtTEi4/lbA==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/3284e90df857ff59f74f40be31a5aa30446850c7}
+    resolution: {integrity: sha512-Cycel+agqSbjCW2jGtJc3aFcv9ai5Fspvr4NBql6NyR1vmXz4xJ1ihzUNu+S4NCz+xMNvyhTvoPnZjFRYOXwEw==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/855338a83e420f90d11912e097b5a436eaa3d60b}
     peerDependencies:
       '@tiptap/core': 2.11.0
       '@tiptap/pm': 2.11.0
@@ -1246,8 +1246,8 @@ packages:
     peerDependencies:
       '@types/react': ^18.0.0
 
-  '@types/react@18.3.27':
-    resolution: {integrity: sha512-cisd7gxkzjBKU2GgdYrTdtQx1SORymWyaAFhaxQPK9bYO9ot3Y5OikQRvY0VYQtvwjeQnizCINJAenh/V7MK2w==}
+  '@types/react@18.3.33':
+    resolution: {integrity: sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3avEI6afVUcnpgBDPw25+7nFJMov3sVDqBigSPz+RaPRNrAqYKeAFXDw==}
 
   '@types/use-sync-external-store@0.0.6':
     resolution: {integrity: sha512-zFDAD+tlpf2r4asuHEj0XH6pY6i0g5NeAHPn+15wk3BV6JA69eERFXC1gyGThDkVa1zCyKr5jox1+2LbV/AMLg==}
@@ -2334,8 +2334,8 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
-  typescript@5.5.4:
-    resolution: {integrity: sha512-Mtq29sKDAEYP7aljRgtPOpTvOfbwRWlS6dPRzwjdE+C0R4brX/GUyhHSecbHMFLNBLcJIPt9nl9yG5TZ1weH+Q==}
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -3030,7 +3030,7 @@ snapshots:
     dependencies:
       react: 18.3.1
 
-  '@open-ent/react@2.5.30-patched(@react-spring/web@9.7.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.62.7(react@18.3.1))(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(@tiptap/react@2.11.0(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react-hook-form@7.71.1(react@18.3.1))(react-i18next@14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
+  '@open-ent/react@2.5.30-patched(@react-spring/web@9.7.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.62.7(react@18.3.1))(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(@tiptap/react@2.11.0(@tiptap/core@2.11.0(@tiptap/pm@2.11.0))(@tiptap/pm@2.11.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react-hook-form@7.71.1(react@18.3.1))(react-i18next@14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@ant-design/icons': 5.4.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@dnd-kit/core': 6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -3100,7 +3100,7 @@ snapshots:
       react-hot-toast: 2.6.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-i18next: 14.1.3(i18next@23.8.1)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-intersection-observer: 9.5.3(react@18.3.1)
-      react-pdf: 10.3.0(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      react-pdf: 10.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-popper: 2.3.0(@popperjs/core@2.11.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-slugify: 3.0.3
       swiper: 12.2.0
@@ -3666,11 +3666,11 @@ snapshots:
 
   '@types/prop-types@15.7.15': {}
 
-  '@types/react-dom@18.3.7(@types/react@18.3.27)':
+  '@types/react-dom@18.3.7(@types/react@18.3.33)':
     dependencies:
-      '@types/react': 18.3.27
+      '@types/react': 18.3.33
 
-  '@types/react@18.3.27':
+  '@types/react@18.3.33':
     dependencies:
       '@types/prop-types': 15.7.15
       csstype: 3.2.3
@@ -4263,9 +4263,9 @@ snapshots:
 
   mdurl@2.0.0: {}
 
-  merge-refs@2.0.0(@types/react@18.3.27):
+  merge-refs@2.0.0(@types/react@18.3.33):
     optionalDependencies:
-      '@types/react': 18.3.27
+      '@types/react': 18.3.33
 
   mime-db@1.52.0: {}
 
@@ -4795,20 +4795,20 @@ snapshots:
 
   react-is@18.3.1: {}
 
-  react-pdf@10.3.0(@types/react@18.3.27)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  react-pdf@10.3.0(@types/react@18.3.33)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       clsx: 2.1.1
       dequal: 2.0.3
       make-cancellable-promise: 2.0.0
       make-event-props: 2.0.0
-      merge-refs: 2.0.0(@types/react@18.3.27)
+      merge-refs: 2.0.0(@types/react@18.3.33)
       pdfjs-dist: 5.4.296
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       tiny-invariant: 1.3.3
       warning: 4.0.3
     optionalDependencies:
-      '@types/react': 18.3.27
+      '@types/react': 18.3.33
 
   react-popper@2.3.0(@popperjs/core@2.11.8)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
@@ -4972,7 +4972,7 @@ snapshots:
 
   tslib@2.8.1: {}
 
-  typescript@5.5.4: {}
+  typescript@5.9.3: {}
 
   ua-is-frozen@0.1.2: {}
 

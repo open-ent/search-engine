@@ -55,7 +55,7 @@ importers:
         version: 18.3.7(@types/react@18.3.27)
       '@vitejs/plugin-react':
         specifier: 4.7.0
-        version: 4.7.0(vite@6.4.4)
+        version: 4.7.0(vite@6.4.6)
       jsdom:
         specifier: 25.0.1
         version: 25.0.1
@@ -63,8 +63,8 @@ importers:
         specifier: 5.5.4
         version: 5.5.4
       vite:
-        specifier: 6.4.4
-        version: 6.4.4
+        specifier: 6.4.6
+        version: 6.4.6
       vitest:
         specifier: 2.1.9
         version: 2.1.9(jsdom@25.0.1)
@@ -663,7 +663,7 @@ packages:
     engines: {node: '>= 10'}
 
   '@open-ent/bootstrap@2.5.30-patched':
-    resolution: {integrity: sha512-c3kE0V91diOllDzhhd2rKxuoHyS5hhKx/V3nkrsoZBjNIStKCAS6am6W95M2liTmGAV5PsZaGGWLnXwmrd8PXg==, tarball: https://npm.pkg.github.com/download/@open-ent/bootstrap/2.5.30-patched/4f5cec942ebf0e7cdd3114774175d38e7d582732}
+    resolution: {integrity: sha512-r7cOHQPRfLZ3+KhvpGYUaVdYh2NtZab9nSKU9E1vCdUIYAfHuRpDHejzlJ207PxrkjfKKRPNvZfTmpnaZA3e4g==, tarball: https://npm.pkg.github.com/download/@open-ent/bootstrap/2.5.30-patched/8a13259e9e15869d348fed901463b8c8c9967553}
 
   '@open-ent/client@2.5.30-patched':
     resolution: {integrity: sha512-fh4lWquSyRgrUqQ6d/ok+3G0/RqcA0LTcqcO7uCJrRHasdTds80/aWwGPVZoT469JohOXgkEfvBqN09wmv+Qyg==, tarball: https://npm.pkg.github.com/download/@open-ent/client/2.5.30-patched/9f0c4e5e8750dc44ca074d508ae6aa7c925949c3}
@@ -674,7 +674,7 @@ packages:
       react: ^18.0.0 || ^19.0.0
 
   '@open-ent/react@2.5.30-patched':
-    resolution: {integrity: sha512-zXQzfy1yWewRvmPmwEcP0cqn/Fl75h6Zu8Nc95PtMtzedj6pow9ESzWqXzhUp4SSd4dTTD/1gV1rd+3b4Kr9Jg==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/a3fa6634812c4af149255116a4b645c7d30c548a}
+    resolution: {integrity: sha512-v1aBDU/BcjlQiRp6hx0v4LDifcN23w8b1/w/h8WBC4Rdvi6AAN0eGTEql++/yUeFF956BPWDDNa5ueG1s1FAxg==, tarball: https://npm.pkg.github.com/download/@open-ent/react/2.5.30-patched/2adb33390092cf59d8d1a574cdab25fdc930b7dc}
     peerDependencies:
       '@react-spring/web': 9.7.5
       '@tanstack/react-query': 5.62.7
@@ -687,7 +687,7 @@ packages:
       react-i18next: 14.1.3
 
   '@open-ent/tiptap-extensions@2.5.30-patched':
-    resolution: {integrity: sha512-QBc8qE/lGKoVTlwHl81dION/9vfEbNEeOJLEMgeLVAdM4yUzDaPWQJlYJ3x8Y3sNe8+vVnSVwT7EvtTEi4/lbA==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/3284e90df857ff59f74f40be31a5aa30446850c7}
+    resolution: {integrity: sha512-Cycel+agqSbjCW2jGtJc3aFcv9ai5Fspvr4NBql6NyR1vmXz4xJ1ihzUNu+S4NCz+xMNvyhTvoPnZjFRYOXwEw==, tarball: https://npm.pkg.github.com/download/@open-ent/tiptap-extensions/2.5.30-patched/855338a83e420f90d11912e097b5a436eaa3d60b}
     peerDependencies:
       '@tiptap/core': 2.11.0
       '@tiptap/pm': 2.11.0
@@ -2399,8 +2399,8 @@ packages:
       terser:
         optional: true
 
-  vite@6.4.4:
-    resolution: {integrity: sha512-xGjU/SyjeNyb0E4KxXBvYz/1C+3JXuujvf2hXNOtnlcE+58o5ajd9N2/n2VhkiJvpCP2qQasnUpx5PXNeI+p1Q==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -3682,7 +3682,7 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@vitejs/plugin-react@4.7.0(vite@6.4.4)':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.6)':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7)
@@ -3690,7 +3690,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.4.4
+      vite: 6.4.6
     transitivePeerDependencies:
       - supports-color
 
@@ -5022,7 +5022,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  vite@6.4.4:
+  vite@6.4.6:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.5)
